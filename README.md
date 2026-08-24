@@ -11,3 +11,4 @@ AI로 제작한 모션을 모아두는 실험실입니다. Lottie JSON과 브라
 | 로또 응모권 장수별 Lottie | 1장부터 7장까지 중앙 정렬과 그림자 타이밍을 맞춘 응모권 모션 | <a href="lotto-ticket-count/index.html"><img src="lotto-ticket-count/preview.gif" width="180" alt="로또 응모권 7장 미리보기"></a> | `lotto-ticket-count/lotto-1.json` ~ `lotto-ticket-count/lotto-7.json` |
 | 로또 카드 수평 펼침 Lottie | 노란 로또 카드 5장이 수평으로 촥 펼쳐지는 모션 | <a href="lotto-card-fan/index.html"><img src="lotto-card-fan/preview.gif" width="180" alt="로또 카드 수평 5장 미리보기"></a> | `lotto-card-fan/horizontal-5.json` |
 | 동전 방사형 튀김 Lottie | 동전 5개가 손에서 튀어나오듯 짧게 방사형으로 흩어지는 모션 | <a href="coin-radial-throw/index.html"><img src="coin-radial-throw/preview-transparent.gif" width="160" alt="동전 방사형 튀김 미리보기"></a> | `coin-radial-throw/coin-radial-throw.json` |
+| 캐시 버튼 리워드 Lottie | 손가락이 버튼을 두 번 누른 뒤 캐시 코인과 파티클로 전환되는 리워드 모션 | <a href="cash-button-reward/index.html"><img src="cash-button-reward/preview.gif" width="160" alt="캐시 버튼 리워드 미리보기"></a> | `cash-button-reward/cash-button-reward.json` |
